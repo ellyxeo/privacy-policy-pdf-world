@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="Conoce cómo PDF World trata tus documentos, firmas, permisos y preferencias. Política de privacidad de ellyxeo.">
+  <meta name="theme-color" content="#f3f6fb">
+  <title>Política de privacidad · PDF World</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%230063ce'/%3E%3Cpath d='M22 12h16l9 9v31H17V12z' fill='white'/%3E%3Cpath d='M38 12v10h9' fill='%2385c8ff'/%3E%3Cpath d='M24 32h16M24 39h16M24 46h10' stroke='%230063ce' stroke-width='3'/%3E%3C/svg%3E">
+  <style>
+    :root{--bg:#f3f6fb;--surface:#fff;--ink:#102744;--muted:#526780;--blue:#0063ce;--soft:#e8f2ff;--jade:#00766d;--jade-soft:#e8f7f1;--line:#dde7f1;--sky:#bceaff;--shadow:0 12px 35px #1a4a7b08;--radius:26px}
+    :root[data-theme="dark"]{--bg:#091626;--surface:#11253b;--ink:#f1f7ff;--muted:#b6c8dc;--blue:#85c8ff;--soft:#193b60;--jade:#54dcc7;--jade-soft:#143a3b;--line:#29445e;--sky:#153f63;--shadow:0 12px 35px #0002}
+    @media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#091626;--surface:#11253b;--ink:#f1f7ff;--muted:#b6c8dc;--blue:#85c8ff;--soft:#193b60;--jade:#54dcc7;--jade-soft:#143a3b;--line:#29445e;--sky:#153f63;--shadow:0 12px 35px #0002}}
+    [hidden]{display:none!important}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:102px}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+    a{color:var(--blue);text-underline-offset:4px}button{font:inherit;cursor:pointer}a,button{-webkit-tap-highlight-color:transparent}a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--blue);outline-offset:5px}svg{display:block}.icon{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;flex:none}
+    .wrap{width:min(1120px,calc(100% - 64px));margin:auto}.skip{position:fixed;top:8px;left:8px;transform:translateY(-150%);background:var(--surface);padding:10px 20px;z-index:10}.skip:focus{transform:none}
+    .topbar{position:sticky;top:0;z-index:5;background:var(--surface);border-bottom:1px solid var(--line)}.topbar .wrap{display:flex;align-items:center;justify-content:space-between;min-height:80px;gap:20px}
+    .brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink);font-size:21px;font-weight:850;letter-spacing:-.8px}.brand-icon{width:43px;height:43px;border-radius:14px;background:linear-gradient(140deg,#1275f4,#0063ce);display:grid;place-items:center;color:white;box-shadow:0 4px 12px #0063ce24}
+    .brand-icon .icon{width:26px;height:26px}.top-actions{display:flex;gap:10px;align-items:center}.pill{display:flex;align-items:center;gap:7px;font-size:12px;font-weight:750;letter-spacing:.02em;background:var(--jade-soft);color:var(--jade);border-radius:40px;padding:7px 13px}.pill .icon{width:17px;height:17px}
+    .icon-button{width:43px;height:43px;border:1px solid var(--line);border-radius:50%;background:var(--surface);color:var(--ink);display:grid;place-items:center}.icon-button:hover{background:var(--soft)}
+    .hero{position:relative;isolation:isolate;overflow:hidden;background:linear-gradient(155deg,var(--sky),var(--bg) 88%)}.hero .wrap{position:relative;padding:62px 0 74px;min-height:373px}.landscape{position:absolute;width:760px;height:auto;right:-150px;bottom:-75px;z-index:-1;opacity:.8;mask-image:linear-gradient(to right,transparent,#000 33%);pointer-events:none}
+    .eyebrow{font-size:11px;font-weight:800;letter-spacing:2px;text-transform:uppercase;color:var(--blue);display:flex;align-items:center;gap:8px}.eyebrow:before{content:"";width:17px;height:3px;border-radius:10px;background:var(--blue)}
+    h1{font-size:clamp(34px,4.5vw,53px);line-height:1.1;letter-spacing:-2px;max-width:650px;margin:18px 0}h1 span{display:block;color:var(--blue)}.hero-copy{max-width:470px;color:var(--muted);margin:0 0 22px;font-size:16px}.date{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:650;background:var(--surface);padding:6px 12px;border-radius:30px}.date .icon{width:15px;height:15px;color:var(--blue)}
+    .highlights{position:relative;margin-top:-24px;display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.highlight{background:var(--surface);border:1px solid var(--line);border-radius:21px;padding:20px;display:flex;align-items:center;gap:13px;box-shadow:var(--shadow)}.tile-icon{display:grid;place-items:center;border-radius:14px;width:45px;height:45px;background:var(--soft);color:var(--blue);flex:none}.highlight:nth-child(2) .tile-icon{background:var(--jade-soft);color:var(--jade)}.highlight:nth-child(3) .tile-icon{background:#fff0e6;color:#c25824}.highlight strong{font-size:14px;line-height:1.4;display:block}.highlight small{font-size:12px;color:var(--muted)}
+    .layout{display:grid;grid-template-columns:225px minmax(0,1fr);gap:35px;margin-top:42px;align-items:start;padding-bottom:56px}.sidebar{position:sticky;top:111px}.nav-title{color:var(--muted);font-weight:750;font-size:11px;letter-spacing:1.6px;text-transform:uppercase;margin:0 0 15px 12px}.toc{display:grid;gap:3px}.toc a{font-size:13px;text-decoration:none;color:var(--muted);padding:9px 12px;border-radius:11px;display:flex;align-items:center;gap:11px;line-height:1.45}.toc a span{font-size:11px;font-weight:700;color:var(--blue);font-variant-numeric:tabular-nums}.toc a:hover,.toc a[aria-current="location"]{background:var(--soft);color:var(--blue)}.side-note{margin:23px 12px 0;padding-top:18px;border-top:1px solid var(--line);font-size:12px;color:var(--muted)}.side-note a{font-weight:650}.print{display:flex;align-items:center;gap:8px;color:var(--blue);background:none;border:0;padding:0;margin-top:16px;font-size:12px;font-weight:700}.print .icon{width:17px}
+    .article{display:grid;gap:16px}.section{padding:29px 32px;border:1px solid var(--line);background:var(--surface);border-radius:var(--radius);box-shadow:var(--shadow);scroll-margin-top:100px}.section-heading{display:flex;align-items:center;gap:12px;margin-bottom:15px}.number{width:31px;height:31px;display:grid;place-items:center;flex:none;border-radius:10px;background:var(--soft);color:var(--blue);font-size:12px;font-weight:800}h2{font-size:20px;line-height:1.35;letter-spacing:-.5px;margin:0}p{margin:0 0 13px}.section p:last-child{margin-bottom:0}.section p,.section li{font-size:14px;color:var(--muted)}strong{color:var(--ink)}.intro p{font-size:15px}.callout{background:var(--jade-soft);border-radius:15px;padding:16px 18px;font-size:14px;color:var(--jade);margin-top:18px}.callout strong{color:var(--jade)}ul{padding-left:20px;margin:12px 0}li{padding-left:4px;margin-bottom:9px}h3{font-size:14px;margin:19px 0 7px;color:var(--ink)}.data-list{margin:0}.data-list div{border-top:1px solid var(--line);padding:14px 0}.data-list div:first-child{border-top:0;padding-top:0}.data-list div:last-child{padding-bottom:0}.data-list dt{font-size:14px;font-weight:750;color:var(--ink);margin-bottom:3px}.data-list dd{margin:0;font-size:14px;color:var(--muted)}.tag{font-size:10px;letter-spacing:.4px;display:inline-block;color:var(--jade);background:var(--jade-soft);padding:3px 7px;border-radius:6px;margin-left:6px;vertical-align:middle}
+    .contact{background:linear-gradient(120deg,var(--soft),var(--surface));position:relative;overflow:hidden}.contact .contact-icon{width:49px;height:49px;border-radius:17px;background:var(--surface);display:grid;place-items:center;color:var(--blue);margin-bottom:16px}.contact p{max-width:530px}.email{display:inline-flex;align-items:center;justify-content:center;gap:10px;text-decoration:none;background:linear-gradient(120deg,#0057c7,#087fe7);color:white;border-radius:14px;padding:12px 18px;font-size:14px;font-weight:700;margin:7px 0 17px;overflow-wrap:anywhere}.email:hover{filter:brightness(1.08)}.contact small{display:block;font-size:12px;color:var(--muted)}
+    footer{border-top:1px solid var(--line);padding:26px 0 34px;color:var(--muted);font-size:12px}footer .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px}footer strong{font-size:14px}footer a{text-decoration:none}.footer-name{display:flex;align-items:center;gap:11px}.footer-dot{height:7px;width:7px;border-radius:50%;background:var(--jade)}
+    @media(min-width:1600px){.hero .wrap{padding-top:74px;padding-bottom:90px}}
+    @media(max-width:850px){.wrap{width:calc(100% - 40px)}.layout{grid-template-columns:185px minmax(0,1fr);gap:20px}.section{padding:25px}.hero .wrap{padding-top:48px}.landscape{right:-280px;opacity:.55}.highlight{padding:16px 12px;gap:9px}.tile-icon{width:36px;height:36px;border-radius:11px}.highlight strong{font-size:12px}.highlight small{font-size:11px}}
+    @media(max-width:650px){.wrap{width:calc(100% - 32px)}.topbar .wrap{min-height:69px}.brand{font-size:19px}.brand-icon{width:37px;height:37px;border-radius:12px}.pill{display:none}.hero .wrap{padding-top:37px;padding-bottom:125px;min-height:350px}.hero-copy{max-width:330px;font-size:14px}.hero h1{font-size:38px;letter-spacing:-1.6px}.landscape{width:600px;right:-180px;bottom:-105px;opacity:.55}.eyebrow{font-size:10px}.date{font-size:10px}.highlights{margin-top:-32px;gap:8px}.highlight{padding:13px 7px;flex-direction:column;gap:7px;text-align:center;border-radius:17px}.highlight small{display:none}.highlight strong{font-size:11px;max-width:95px}.layout{display:block;margin-top:24px;padding-bottom:28px}.sidebar{position:static;margin-bottom:19px}.nav-title{margin-left:2px;margin-bottom:9px}.toc{display:flex;gap:6px;overflow-x:auto;padding-bottom:8px;scrollbar-width:thin}.toc a{flex:none;background:var(--surface);border:1px solid var(--line);padding:8px 11px;font-size:12px;white-space:nowrap}.toc a span{display:none}.side-note{display:none}.section{padding:22px 20px;border-radius:21px}.section-heading{gap:10px}h2{font-size:19px}.section p,.section li,.data-list dd{font-size:13px;line-height:1.85}.section .intro p{font-size:14px}.article{gap:12px}.email{font-size:13px;padding:11px 14px}.contact small{font-size:11px}footer .wrap{align-items:flex-start;gap:18px;flex-direction:column}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+    @media print{html{color-scheme:light;scroll-behavior:auto}body{background:white;color:#102744;font-size:11pt}.topbar{position:static}.top-actions,.sidebar,.highlights,.print,.skip,.landscape{display:none!important}.wrap{width:100%}.hero{background:none}.hero .wrap{padding:20px 0;min-height:0}.hero-copy{max-width:none}.layout{display:block;margin-top:10px}.section{box-shadow:none;border-color:#ddd;background:white;padding:18px 0;border-radius:0;break-inside:avoid}.section p,.section li,.data-list dd,.hero-copy{color:#334155}.article{display:block}h1{font-size:28pt}.contact{background:none}a{color:#0055aa}.email{background:none;color:#0055aa;padding:0}.email svg{display:none}.number{background:#eef5ff;color:#0055aa}.contact-icon{display:none!important}footer{padding:15px 0}.date{background:none}.tag{color:#00766d}.callout{background:#f1faf6;color:#00665f}}
+  </style>
+</head>
+<body id="inicio">
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<svg aria-hidden="true" width="0" height="0" style="position:absolute;overflow:hidden"><defs>
+  <symbol id="file" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8zM14 2v6h6M8 13h8M8 17h5"/></symbol>
+  <symbol id="shield" viewBox="0 0 24 24"><path d="M12 3 3.5 6.5v6c0 4.5 8.5 8.5 8.5 8.5s8.5-4 8.5-8.5v-6zM8 12l2.5 2.5L16 9"/></symbol>
+  <symbol id="phone" viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M10 5h4M11 19h2"/></symbol>
+  <symbol id="person" viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.5"/><path d="M5 21v-3a7 7 0 0 1 14 0v3"/></symbol>
+  <symbol id="share" viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m9 10 6-3M9 14l6 3"/></symbol>
+  <symbol id="calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4M17 3v4M3 11h18M8 15h2M14 15h2"/></symbol>
+  <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5 19 19M5 19l1.5-1.5M17.5 6.5 19 5"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></symbol>
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="print" viewBox="0 0 24 24"><path d="M6 9V3h12v6M6 18H3v-8a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v8h-3M6 14h12v7H6zM17 11h1"/></symbol>
+</defs></svg>
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="#inicio" aria-label="PDF World, volver al inicio"><span class="brand-icon"><svg class="icon" aria-hidden="true"><use href="#file"/></svg></span>PDF World</a>
+    <div class="top-actions"><span class="pill"><svg class="icon" aria-hidden="true"><use href="#shield"/></svg>Centro de privacidad</span>
+      <button class="icon-button" id="theme" type="button" aria-label="Cambiar tema" title="Cambiar tema" hidden><svg class="icon" aria-hidden="true"><use href="#sun"/></svg></button>
+    </div>
+  </div>
+</header>
+<main>
+  <div class="hero">
+    <div class="wrap">
+      <svg class="landscape" viewBox="0 0 390 180" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+    <path fill="#FFF8C8" opacity="0.22"
+        d="M247,60a48,48 0,1 0,96,0a48,48 0,1 0,-96,0"/>
+    <path fill="#FFF4CE" opacity="0.48"
+        d="M257,60a38,38 0,1 0,76,0a38,38 0,1 0,-76,0"/>
+    <path fill="#FFBB6E"
+        d="M265,60a30,30 0,1 0,60,0a30,30 0,1 0,-60,0"/>
+    <path fill="#FFCA7D"
+        d="M268,60a27,27 0,1 0,54,0a27,27 0,1 0,-54,0"/>
+    <path fill="#FFFFFF" opacity="0.67"
+        d="M202 45Q215 42 226 42Q230 35 241 38Q247 28 261 38Q264 41 277 41L290 43ZM294 56Q332 54 336 50Q348 43 362 51L382 56ZM145 84Q174 82 186 78Q205 69 213 78L260 84Z"/>
+    <path fill="#71BBCE" opacity="0.43"
+        d="M0 102Q16 90 27 96T52 100Q66 91 92 102L151 107L185 91L197 94Q213 90 228 71Q237 66 242 70Q249 76 255 74L269 62Q275 59 282 67L298 77L330 54L359 64L390 28V134H0Z"/>
+    <path fill="#58B2C8" opacity="0.65"
+        d="M101 119Q143 97 151 102T191 98Q204 91 210 94T243 82Q251 77 263 85T282 82Q289 76 300 77L314 69L348 77L368 47L390 37V140H101Z"/>
+    <path fill="#FAFEFF" opacity="0.64"
+        d="M168 108Q225 93 264 93L222 98L324 98L316 118ZM275 69L334 61L377 67Z"/>
+    <path fill="#3798AE" opacity="0.87"
+        d="M0 89L18 98L32 100L48 110L87 114L98 121H0ZM181 122L215 108L234 106L259 93L269 93L289 82L295 85L306 82L327 92L367 67L390 52V130Z"/>
+    <path fill="#277694"
+        d="M390 40L378 51L375 61L359 69L352 77L338 80L321 95L286 100L261 111L243 116L223 122L390 134Z"/>
+    <path fill="#FFFFFF" opacity="0.45"
+        d="M0 122H390V180H0Z"/>
+    <path fill="#4AA5BA" opacity="0.44"
+        d="M390 120H228L298 126L260 130L320 133L291 136L390 144ZM0 119L79 121L10 126L53 133L0 139Z"/>
+    <path fill="#FFFFFF" opacity="0.82"
+        d="M257 119L325 118L318 120L273 121ZM182 127H277L212 129ZM56 125H123L77 127ZM285 129H374L347 131H312Z"/>
+    <path fill="#13516D"
+        d="M331 31L332 21L333 31L337 38L327 38ZM323 43H341V83H323Z"/>
+    <path fill="#124760"
+        d="M314 38Q318 42 326 35L332 30L338 35Q346 42 350 38L346 42L340 43H324L318 42Z"/>
+    <path fill="#FFDF93"
+        d="M325 43h14v4h-14ZM323 48h18v1h-18Z"/>
+    <path fill="#1A5971"
+        d="M328 43h2v4h-2ZM334 43h2v4h-2Z"/>
+    <path fill="#124760"
+        d="M312 50Q316 54 326 47L332 42L338 47Q348 54 352 50L348 54L340 55H324L316 54Z"/>
+    <path fill="#FFDF93"
+        d="M325 55h14v4h-14ZM323 60h18v1h-18Z"/>
+    <path fill="#1A5971"
+        d="M328 55h2v4h-2ZM334 55h2v4h-2Z"/>
+    <path fill="#124760"
+        d="M310 62Q314 66 326 59L332 54L338 59Q350 66 354 62L350 66L340 67H324L314 66Z"/>
+    <path fill="#FFDF93"
+        d="M325 67h14v4h-14ZM323 72h18v1h-18Z"/>
+    <path fill="#1A5971"
+        d="M328 67h2v4h-2ZM334 67h2v4h-2Z"/>
+    <path fill="#124760"
+        d="M308 74Q312 78 326 71L332 66L338 71Q352 78 356 74L352 78L340 79H324L312 78Z"/>
+    <path fill="#FFDF93"
+        d="M325 79h14v4h-14ZM323 84h18v1h-18Z"/>
+    <path fill="#1A5971"
+        d="M328 79h2v4h-2ZM334 79h2v4h-2Z"/>
+    <path fill="#124760"
+        d="M316 80H348V87H316ZM265 116Q279 109 302 91L324 82L351 83L376 68L390 63V123L359 119L310 120Z"/>
+    <g transform="translate(309 96) scale(1 1)">
+    <path fill="#124760"
+        d="M0 -25L4 -15L2 -16L7 -10L3 -11L9 -5L2 -6L2 1H-2V-6L-9 -4L-4 -11L-7 -10L-2 -16L-4 -15Z"/>
+    </g>
+    <g transform="translate(354 90) scale(1.4 1.4)">
+    <path fill="#124760"
+        d="M0 -25L4 -15L2 -16L7 -10L3 -11L9 -5L2 -6L2 1H-2V-6L-9 -4L-4 -11L-7 -10L-2 -16L-4 -15Z"/>
+    </g>
+    <g transform="translate(367 82) scale(1 1)">
+    <path fill="#124760"
+        d="M0 -25L4 -15L2 -16L7 -10L3 -11L9 -5L2 -6L2 1H-2V-6L-9 -4L-4 -11L-7 -10L-2 -16L-4 -15Z"/>
+    </g>
+    <g transform="translate(383 86) scale(2 2)">
+    <path fill="#124760"
+        d="M0 -25L4 -15L2 -16L7 -10L3 -11L9 -5L2 -6L2 1H-2V-6L-9 -4L-4 -11L-7 -10L-2 -16L-4 -15Z"/>
+    </g>
+    <g transform="translate(288 109) scale(0.85 0.85)">
+    <path fill="#124760"
+        d="M0 -25L4 -15L2 -16L7 -10L3 -11L9 -5L2 -6L2 1H-2V-6L-9 -4L-4 -11L-7 -10L-2 -16L-4 -15Z"/>
+    </g>
+    <g transform="translate(374 101) scale(1.6 1.6)">
+    <path fill="#124760"
+        d="M0 -25L4 -15L2 -16L7 -10L3 -11L9 -5L2 -6L2 1H-2V-6L-9 -4L-4 -11L-7 -10L-2 -16L-4 -15Z"/>
+    </g>
+    <g transform="translate(276 112) scale(0.65 0.65)">
+    <path fill="#124760"
+        d="M0 -25L4 -15L2 -16L7 -10L3 -11L9 -5L2 -6L2 1H-2V-6L-9 -4L-4 -11L-7 -10L-2 -16L-4 -15Z"/>
+    </g>
+    <path fill="#175572"
+        d="M194 42Q200 39 204 43Q206 37 214 36Q208 39 205 46Q202 42 194 42ZM220 27Q226 25 229 29Q232 24 239 24Q233 26 229 32Q226 28 220 27ZM224 54Q228 53 231 55Q234 51 240 52Q235 52 231 58Z"/>
+</svg>
+
+      <div class="eyebrow">PDF World · ellyxeo</div>
+      <h1>Política de<span>privacidad.</span></h1>
+      <p class="hero-copy">Tus documentos merecen claridad. Aquí te explicamos qué información utiliza la app y cómo puedes gestionarla.</p>
+      <div class="date"><svg class="icon" aria-hidden="true"><use href="#calendar"/></svg>Última actualización · <time datetime="2026-12-16">16 de diciembre de 2026</time></div>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="highlights" aria-label="Aspectos principales de la app">
+      <div class="highlight"><span class="tile-icon"><svg class="icon" aria-hidden="true"><use href="#phone"/></svg></span><div><strong>Procesamiento local</strong><small>Tus archivos, en tu dispositivo</small></div></div>
+      <div class="highlight"><span class="tile-icon"><svg class="icon" aria-hidden="true"><use href="#person"/></svg></span><div><strong>Sin crear una cuenta</strong><small>Abre la app y empieza</small></div></div>
+      <div class="highlight"><span class="tile-icon"><svg class="icon" aria-hidden="true"><use href="#share"/></svg></span><div><strong>Tú decides qué compartir</strong><small>Elige el archivo y el destino</small></div></div>
+    </div>
+    <div class="layout">
+      <aside class="sidebar" aria-label="Navegación de la política">
+        <p class="nav-title">En esta página</p>
+        <nav class="toc" aria-label="Contenido">
+          <a href="#contenido"><span>01</span>Acerca de esta política</a>
+          <a href="#informacion"><span>02</span>Información que usamos</a>
+          <a href="#permisos"><span>03</span>Permisos y acceso</a>
+          <a href="#conexiones"><span>04</span>Conexiones y terceros</a>
+          <a href="#conservacion"><span>05</span>Conservación y eliminación</a>
+          <a href="#seguridad"><span>06</span>Seguridad y tus decisiones</a>
+          <a href="#sitio"><span>07</span>Sobre esta página web</a>
+          <a href="#cambios"><span>08</span>Cambios en la política</a>
+          <a href="#contacto"><span>09</span>Contacto</a>
+        </nav>
+        <div class="side-note">¿Tienes alguna duda?<br><a href="mailto:ellyxeo@gmail.com">Escríbenos</a><button class="print" id="print-page" type="button" hidden><svg class="icon" aria-hidden="true"><use href="#print"/></svg>Imprimir o guardar PDF</button></div>
+      </aside>
+      <div class="article">
+        <section class="section intro" id="contenido" tabindex="-1">
+          <div class="section-heading"><span class="number" aria-hidden="true">01</span><h2>Acerca de esta política</h2></div>
+          <p><strong>PDF World</strong> es una aplicación de Android desarrollada por <strong>ellyxeo</strong> para convertir, organizar, comprimir, redimensionar y firmar documentos. Esta política explica el tratamiento de información en la versión actual de la app y en esta página.</p>
+          <p>El responsable de la aplicación es ellyxeo. Para consultas de privacidad puedes escribir a <a href="mailto:ellyxeo@gmail.com">ellyxeo@gmail.com</a>.</p>
+          <div class="callout"><strong>Los documentos se procesan en tu dispositivo.</strong> La app no envía tus PDF, imágenes, archivos de Office ni trazos de firma a servidores del desarrollador. Las conexiones al cargar contenido web, los servicios de almacenamiento que elijas y las copias de seguridad se explican más abajo.</div>
+        </section>
+        <section class="section" id="informacion">
+          <div class="section-heading"><span class="number" aria-hidden="true">02</span><h2>Información que usamos</h2></div>
+          <dl class="data-list">
+            <div><dt>Documentos e imágenes <span class="tag">EN TU DISPOSITIVO</span></dt><dd>La app accede al contenido y a datos como el nombre, tamaño y número de páginas de los archivos que seleccionas, para mostrar vistas previas y realizar la operación solicitada. La lista de archivos recientes se obtiene de la carpeta de salida configurada.</dd></div>
+            <div><dt>Firma manuscrita</dt><dd>Los trazos que dibujas se mantienen en el editor y se incorporan al PDF cuando guardas una copia firmada. La firma queda dentro de ese documento. La app no crea un perfil biométrico ni guarda una plantilla de firma para usos posteriores.</dd></div>
+            <div><dt>Preferencias</dt><dd>El tema visual y la ubicación de la carpeta de salida se guardan en el almacenamiento de la app para recordar tus ajustes.</dd></div>
+            <div><dt>Consultas de soporte</dt><dd>Si nos escribes, recibimos tu dirección de correo y la información que incluyas para atender tu consulta. Evita adjuntar documentos sensibles salvo que sean necesarios y decidas compartirlos.</dd></div>
+          </dl>
+          <h3>Cuentas, publicidad y estadísticas</h3>
+          <p>La versión actual no requiere registro y no integra servicios de publicidad, seguimiento publicitario ni analítica de uso. El desarrollador no vende tus documentos ni los utiliza para crear perfiles publicitarios.</p>
+        </section>
+        <section class="section" id="permisos">
+          <div class="section-heading"><span class="number" aria-hidden="true">03</span><h2>Permisos y acceso</h2></div>
+          <ul>
+            <li><strong>Archivos y fotos seleccionados.</strong> Usamos los selectores de Android para abrir los documentos e imágenes que eliges. Al seleccionar una carpeta, puedes permitir que la app acceda a ella para guardar y consultar los resultados. Algunos accesos pueden mantenerse entre sesiones.</li>
+            <li><strong>Almacenamiento en versiones antiguas.</strong> En Android 9 o anterior, algunas operaciones pueden pedir permiso para guardar archivos en el almacenamiento compartido.</li>
+            <li><strong>Internet.</strong> Se utiliza para cargar direcciones web y recursos remotos en la herramienta HTML a PDF. Esta conexión no implica enviar los documentos que usas en las demás herramientas al desarrollador.</li>
+          </ul>
+          <p>La versión actual no solicita acceso a contactos, ubicación, micrófono ni cámara. Puedes gestionar los permisos en los ajustes de Android y elegir otra carpeta de salida desde los ajustes de PDF World.</p>
+        </section>
+        <section class="section" id="conexiones">
+          <div class="section-heading"><span class="number" aria-hidden="true">04</span><h2>Conexiones y terceros</h2></div>
+          <h3>Al convertir páginas web o HTML</h3>
+          <p>La app utiliza Android WebView. Al abrir una dirección o contenido HTML con recursos remotos, el dispositivo puede contactar con el sitio y con sus proveedores de imágenes, fuentes, scripts u otros recursos. Esos servicios pueden recibir tu dirección IP, la dirección solicitada e información técnica del navegador, y pueden utilizar cookies o almacenamiento web según su funcionamiento. Sus propias políticas de privacidad se aplican a esas conexiones.</p>
+          <h3>Al abrir o compartir archivos</h3>
+          <p>Cuando eliges abrir un resultado en otra aplicación o compartirlo, Android da acceso al archivo seleccionado al destino que elijas. El tratamiento posterior depende de esa aplicación o destinatario.</p>
+          <h3>Carpetas en la nube y copias de seguridad</h3>
+          <p>Si eliges una carpeta de un proveedor como Google Drive, ese proveedor puede descargar o sincronizar los archivos con sus servidores. Además, Android puede incluir datos de la app en copias de seguridad o transferencias entre dispositivos, según tu configuración. Estos servicios se rigen por las condiciones del proveedor que utilices.</p>
+        </section>
+        <section class="section" id="conservacion">
+          <div class="section-heading"><span class="number" aria-hidden="true">05</span><h2>Conservación y eliminación</h2></div>
+          <ul>
+            <li><strong>Resultados guardados.</strong> Los documentos e imágenes exportados permanecen en la carpeta de salida hasta que los elimines. Por defecto, la app utiliza Documents/PDFWorld. Desinstalar la app puede dejar intactos los archivos del almacenamiento compartido o de la nube.</li>
+            <li><strong>Archivos temporales y vistas previas.</strong> Algunas operaciones crean archivos en la caché de la app. Se eliminan al finalizar cuando la operación lo contempla o pueden permanecer hasta que Android o tú limpien esa caché. Las vistas previas en memoria se descartan al liberar esos recursos.</li>
+            <li><strong>Preferencias.</strong> Se conservan hasta que las cambies o borres los datos de la app. Android puede restaurarlas desde una copia de seguridad si esa función está habilitada.</li>
+            <li><strong>Correo de soporte.</strong> Conservamos las consultas mientras sean necesarias para atenderlas y dar seguimiento. Puedes solicitar su eliminación en el correo de contacto. Si debemos conservar algún dato por una obligación aplicable, te explicaremos el motivo.</li>
+          </ul>
+          <p>Para eliminar archivos, utiliza el gestor de archivos de Android o el servicio de almacenamiento donde los guardaste. Para borrar caché y preferencias, abre la información de PDF World en los ajustes de Android y entra en Almacenamiento. Si hay copias en la nube o de seguridad, gestiónalas también con su proveedor.</p>
+        </section>
+        <section class="section" id="seguridad">
+          <div class="section-heading"><span class="number" aria-hidden="true">06</span><h2>Seguridad y tus decisiones</h2></div>
+          <p>El procesamiento local utiliza las protecciones de almacenamiento y permisos de Android. Los archivos exportados quedan sujetos a la seguridad de la ubicación que elijas. La app no añade cifrado con contraseña a todos los documentos por defecto.</p>
+          <p>Puedes elegir qué archivos abrir, dónde guardar los resultados y con quién compartirlos. Para contenido web, revisa el sitio que visitas y utiliza direcciones HTTPS cuando estén disponibles.</p>
+          <p>Para consultar el tratamiento de tus datos o solicitar el acceso, la corrección o la eliminación de información que nos hayas enviado directamente, escribe al correo de contacto. Atenderemos la solicitud según corresponda y la normativa aplicable. El desarrollador no puede acceder de forma remota a tus archivos locales para borrarlos.</p>
+        </section>
+        <section class="section" id="sitio">
+          <div class="section-heading"><span class="number" aria-hidden="true">07</span><h2>Sobre esta página web</h2></div>
+          <p>Esta página no incorpora servicios de analítica, anuncios, fuentes externas ni cookies propias. La preferencia de tema de esta página se mantiene solo mientras está abierta.</p>
+          <p>Cuando se aloja en GitHub Pages, GitHub puede tratar datos técnicos de la visita. GitHub indica que registra las direcciones IP de los visitantes por motivos de seguridad. Puedes consultar su <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages" rel="noopener noreferrer">documentación sobre GitHub Pages</a> y su <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener noreferrer">declaración de privacidad</a>.</p>
+        </section>
+        <section class="section" id="cambios">
+          <div class="section-heading"><span class="number" aria-hidden="true">08</span><h2>Cambios en la política</h2></div>
+          <p>Actualizaremos esta página cuando cambien las funciones de la app o sus prácticas de tratamiento de datos. La fecha de la parte superior identifica la revisión de esta política. Si un cambio requiere información adicional o consentimiento, se solicitará según corresponda.</p>
+        </section>
+        <section class="section contact" id="contacto">
+          <div class="contact-icon"><svg class="icon" aria-hidden="true"><use href="#mail"/></svg></div>
+          <div class="section-heading"><span class="number" aria-hidden="true">09</span><h2>Hablemos de privacidad</h2></div>
+          <p>Si tienes preguntas sobre esta política o sobre cómo PDF World trata tu información, puedes contactar con el desarrollador.</p>
+          <a class="email" href="mailto:ellyxeo@gmail.com?subject=Privacidad%20de%20PDF%20World"><svg class="icon" aria-hidden="true"><use href="#mail"/></svg>ellyxeo@gmail.com<svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+          <small>Responsable de PDF World · <strong>ellyxeo</strong></small>
+        </section>
+      </div>
+    </div>
+  </div>
+</main>
+<footer><div class="wrap"><div class="footer-name"><span class="footer-dot" aria-hidden="true"></span><strong>PDF World</strong><span>Una app de ellyxeo</span></div><a href="#inicio">Volver al inicio ↑</a></div></footer>
+<script>
+  (() => {
+    const root = document.documentElement;
+    const theme = document.getElementById('theme');
+    const print = document.getElementById('print-page');
+    const media = window.matchMedia('(prefers-color-scheme: dark)');
+    function updateLabel() {
+      const dark = root.dataset.theme ? root.dataset.theme === 'dark' : media.matches;
+      theme.setAttribute('aria-label', dark ? 'Activar tema claro' : 'Activar tema oscuro');
+      theme.title = theme.getAttribute('aria-label');
+      document.querySelector('meta[name="theme-color"]').content = dark ? '#091626' : '#f3f6fb';
+    }
+    theme.hidden = false;
+    theme.addEventListener('click', () => {
+      const dark = root.dataset.theme ? root.dataset.theme === 'dark' : media.matches;
+      root.dataset.theme = dark ? 'light' : 'dark';
+      updateLabel();
+    });
+    if (media.addEventListener) media.addEventListener('change', updateLabel);
+    updateLabel();
+    print.hidden = false;
+    print.addEventListener('click', () => window.print());
+    const links = [...document.querySelectorAll('.toc a')];
+    if ('IntersectionObserver' in window) {
+      const observer = new IntersectionObserver(entries => {
+        const entry = entries.filter(e => e.isIntersecting).sort((a,b) => a.boundingClientRect.top - b.boundingClientRect.top)[0];
+        if (!entry) return;
+        links.forEach(link => {
+          if (link.hash === '#' + entry.target.id) link.setAttribute('aria-current', 'location');
+          else link.removeAttribute('aria-current');
+        });
+      }, {rootMargin: '-90px 0px -55% 0px', threshold: 0});
+      document.querySelectorAll('main section[id]').forEach(section => observer.observe(section));
+    }
+  })();
+</script>
+</body>
+</html>
